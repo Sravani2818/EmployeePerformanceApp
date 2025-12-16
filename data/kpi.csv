@@ -1,0 +1,16 @@
+empId,metric,value,weight
+E001,SalesGrowth,0.90,0.4
+E001,CustomerSatisfaction,0.80,0.3
+E001,Attendance,0.95,0.3
+E002,SalesGrowth,0.75,0.4
+E002,CustomerSatisfaction,0.70,0.3
+E002,Attendance,0.85,0.3
+E003,SalesGrowth,0.60,0.4
+E003,CustomerSatisfaction,0.65,0.3
+E003,Attendance,0.80,0.3
+E004,SalesGrowth,0.95,0.4
+E004,CustomerSatisfaction,0.90,0.3
+E004,Attendance,0.90,0.3
+E005,SalesGrowth,0.50,0.4
+E005,CustomerSatisfaction,0.60,0.3
+E005,Attendance,0.70,0.3

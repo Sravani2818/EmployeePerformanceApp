@@ -1,0 +1,4 @@
+metric,priority,weight
+SalesGrowth,5,0.50
+CustomerSatisfaction,3,0.30
+Attendance,2,0.20
